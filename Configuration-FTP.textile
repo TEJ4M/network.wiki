@@ -4,4 +4,3 @@ Serveur FTP Test sur l'ordi de Julian
 Username: ftpserver
 password: admin
 
-*Super simple* https://www.wikihow.com/Set-up-an-FTP-Server-in-Ubuntu-Linux
